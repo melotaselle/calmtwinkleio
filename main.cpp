@@ -27,28 +27,17 @@ void digit_count() {
     (void)digits;
 }
 
-void digit_product() {
-    int n = 2345;
-    int product = 1;
-    while (n > 0) {
-        product *= (n % 10);
-        n /= 10;
-    }
-    (void)product;
-}
-
 extern "C" int serene_ember();
-extern "C" void sable_boulder();
-extern "C" void golden_kite();
-extern "C" void cobalt_beacon();
+extern "C" void prime_summit();
+extern "C" void placid_vale();
+extern "C" void sable_canyon();
 
 int main() {
     vector_max();
     balanced_sum();
     digit_count();
-    digit_product();
-    sable_boulder();
-    golden_kite();
-    cobalt_beacon();
+    prime_summit();
+    placid_vale();
+    sable_canyon();
     return serene_ember();
 }
